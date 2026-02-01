@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",                /* Support top-level await */
+    "module": "NodeNext",              /* Use modern ESM modules */
+    "moduleResolution": "NodeNext",    /* Resolve packages correctly */
+    "outDir": "./dist",
+    "rootDir": "./src",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": ["src/**/*"]
+}

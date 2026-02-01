@@ -24,8 +24,8 @@ This server exposes 4 powerful tools to your AI Agent:
 ### Installation
 
 1.  **Clone the repository:**
-    ```bash
-    git clone [https://github.com/yourusername/grid-esports-mcp.git](https://github.com/yourusername/grid-esports-mcp.git)
+```bash
+    git clone [https://github.com/resilientbeast/grid-esports-mcp.git](https://github.com/resilientbeast/grid-esports-mcp.git)
     cd grid-esports-mcp
     ```
 
